@@ -1,0 +1,7 @@
+__pycache__
+.venv
+KMS
+.env*
+credentials.json
+token.json
+uv.lock
